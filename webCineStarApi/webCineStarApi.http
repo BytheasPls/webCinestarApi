@@ -1,0 +1,6 @@
+@webCineStarApi_HostAddress = http://localhost:5224
+
+GET {{webCineStarApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
